@@ -22,8 +22,6 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- 로고 폰트: '심로로' 세 글자만 받아와서 아주 가벼움 -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gugi&text=%EC%8B%AC%EB%A1%9C%EB%A1%9C&display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <style>
       * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -192,7 +190,8 @@
       :root { --sub: #47633a; }
       .hero { padding: 36px 24px 52px; }
       .hero::after { height: 40px; }
-      .wordmark { font-size: clamp(52px, 15vw, 68px); }
+      .wordmark { font-size: 0; }
+      .avatar { display: block; margin: 0 auto; width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 5px solid #fff; background: #c4ee84; box-shadow: 0 6px 18px rgba(40,70,20,.22); }
       .profile { margin-top: -14px; }
       .bio { margin-top: 6px; }
       .actions-row { display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 12px; }
@@ -235,7 +234,7 @@
       <div class="island" aria-hidden="true"></div>
     <main class="page">
       <header class="hero">
-        <h1 class="wordmark">심로로</h1>
+        <h1 class="wordmark"><img class="avatar" src="avatar.webp" width="120" height="120" alt="심로로" /></h1>
       </header>
 
       <section class="profile">
@@ -286,6 +285,7 @@
           <span class="d">쿠팡에서 제품 보기</span>
         </a>
         <p class="notice">이 링크로 구매하면 심로로가 일정액의 수수료를 받아요</p>
+        <p class="notice">🎨 프로필 일러스트 @k66luv966</p>
       </section>
 
       <section class="groups" id="posts" aria-label="게시물 링크 모음">
