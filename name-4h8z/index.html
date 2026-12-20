@@ -119,18 +119,18 @@ function card(name,list,imgs){ // 1080 x 1920
  g.textAlign="center";
  fit(g,name+" × 케로로 소대",96,820);g.fillStyle=INK;g.fillText(name+" × 케로로 소대",540,py+170);
  g.font="800 40px "+F;g.fillStyle="#4d7c0f";g.fillText("이름 궁합 결과",540,py+250);
- var b=list[0],cy=py+490,R=190;
+ var b=list[0],cy=py+470,R=170;
  circle(g,imgs[b.k],540,cy,R,M[b.k].color);
  // 베스트 라벨
- var lab="BEST 궁합";g.font="900 36px "+F;var lw=g.measureText(lab).width+56;g.fillStyle=INK;g.fillRect(540-lw/2,cy+R+34,lw,64);g.fillStyle="#fff";g.fillText(lab,540,cy+R+68);
- fit(g,M[b.k].name+" "+b.p+"%",120,800);g.fillStyle="#b03030";g.fillText(M[b.k].name+" "+b.p+"%",540,cy+R+190);
- g.font="800 40px "+F;g.fillStyle="#4d7c0f";g.fillText(tier(b.p),540,cy+R+270);
- fit(g,name+" × "+M[b.k].name,40,780,900);g.fillStyle=INK;g.fillText(name+" × "+M[b.k].name,540,cy+R+335);
- g.font="700 36px "+F;g.fillStyle=INK;var yy=cy+R+392;wrap(g,M[b.k].blurb,780).forEach(function(l){g.fillText(l,540,yy);yy+=50});
+ var lab="BEST 궁합";g.font="900 36px "+F;var lw=g.measureText(lab).width+56;g.fillStyle=INK;g.fillRect(540-lw/2,cy+R+26,lw,60);g.fillStyle="#fff";g.fillText(lab,540,cy+R+57);
+ fit(g,M[b.k].name+" "+b.p+"%",120,800);g.fillStyle="#b03030";g.fillText(M[b.k].name+" "+b.p+"%",540,cy+R+160);
+ g.font="800 40px "+F;g.fillStyle="#4d7c0f";g.fillText(tier(b.p),540,cy+R+248);
+ fit(g,name+" × "+M[b.k].name,40,780,900);g.fillStyle=INK;g.fillText(name+" × "+M[b.k].name,540,cy+R+318);
+ g.font="700 34px "+F;g.fillStyle=INK;var yy=cy+R+376;wrap(g,M[b.k].blurb,800).forEach(function(l){g.fillText(l,540,yy);yy+=48});
  // 전체 순위
  var ry=py+1200;
  list.forEach(function(it,i){
-  var y=ry+i*82;circle(g,imgs[it.k],150,y,32,M[it.k].color);
+  var y=ry+i*78;circle(g,imgs[it.k],150,y,32,M[it.k].color);
   g.textAlign="left";g.font="900 38px "+F;g.fillStyle=INK;g.fillText(M[it.k].name,206,y+2);
   var bx=350,bw=440;g.fillStyle="#eee";g.fillRect(bx,y-16,bw,32);g.fillStyle=M[it.k].color;g.fillRect(bx,y-16,bw*(it.p-50)/50,32);g.lineWidth=4;g.strokeStyle=INK;g.strokeRect(bx,y-16,bw,32);
   g.textAlign="right";g.font="900 40px "+F;g.fillStyle=INK;g.fillText(it.p+"%",px+pw-40,y+2);
