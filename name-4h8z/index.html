@@ -52,7 +52,7 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
   <h1>내 이름 × 케로로 소대<br>궁합 보기</h1>
   <p>이름만 넣으면 5초 만에 나와요.</p>
   <input class="in" id="nm" type="text" maxlength="10" placeholder="내 이름 (별명도 좋아요)" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" data-clarity-mask="True">
-  <p class="note">입력한 이름은 저장하지 않아요</p>
+  <p class="note">입력한 이름은 저장하지 않아요 · 재미로 보는 궁합이에요</p>
   <button class="btn" id="go">궁합 보기</button>
  </section>
  <section id="result" hidden>
@@ -125,21 +125,23 @@ function card(name,list,imgs){ // 1080 x 1920
  var lab="BEST 궁합";g.font="900 36px "+F;var lw=g.measureText(lab).width+56;g.fillStyle=INK;g.fillRect(540-lw/2,cy+R+34,lw,64);g.fillStyle="#fff";g.fillText(lab,540,cy+R+68);
  fit(g,M[b.k].name+" "+b.p+"%",120,800);g.fillStyle="#b03030";g.fillText(M[b.k].name+" "+b.p+"%",540,cy+R+190);
  g.font="800 40px "+F;g.fillStyle="#4d7c0f";g.fillText(tier(b.p),540,cy+R+270);
- g.font="700 36px "+F;g.fillStyle=INK;var yy=cy+R+340;wrap(g,M[b.k].blurb,780).forEach(function(l){g.fillText(l,540,yy);yy+=52});
+ fit(g,name+" × "+M[b.k].name,40,780,900);g.fillStyle=INK;g.fillText(name+" × "+M[b.k].name,540,cy+R+335);
+ g.font="700 36px "+F;g.fillStyle=INK;var yy=cy+R+392;wrap(g,M[b.k].blurb,780).forEach(function(l){g.fillText(l,540,yy);yy+=50});
  // 전체 순위
- var ry=py+1180;
+ var ry=py+1200;
  list.forEach(function(it,i){
-  var y=ry+i*84;circle(g,imgs[it.k],150,y,32,M[it.k].color);
+  var y=ry+i*82;circle(g,imgs[it.k],150,y,32,M[it.k].color);
   g.textAlign="left";g.font="900 38px "+F;g.fillStyle=INK;g.fillText(M[it.k].name,206,y+2);
   var bx=350,bw=440;g.fillStyle="#eee";g.fillRect(bx,y-16,bw,32);g.fillStyle=M[it.k].color;g.fillRect(bx,y-16,bw*(it.p-50)/50,32);g.lineWidth=4;g.strokeStyle=INK;g.strokeRect(bx,y-16,bw,32);
   g.textAlign="right";g.font="900 40px "+F;g.fillStyle=INK;g.fillText(it.p+"%",px+pw-40,y+2);
  });
+ g.textAlign="center";g.font="700 28px "+F;g.fillStyle="#5a6a50";g.fillText("재미로 보는 궁합이에요 · 결과는 이름마다 정해져 있어요",540,py+ph-44);
  g.textAlign="left";g.font="800 30px "+F;g.fillStyle="#5a6a50";g.fillText("@463simroro",70,1858);
  return c;
 }
 function show(name){
  var list=score(name);current={name:name,top:list[0]};file=null;
- var tx=name+"궁합.exe이름결과케로로소대BEST운명같은찰떡꽤잘맞는티격태격친해지는"+KEYS.map(function(k){return M[k].name+M[k].blurb}).join("");
+ var tx=name+"재미로보는궁합이에요결과는이름마다정해져있어요×궁합.exe이름결과케로로소대BEST운명같은찰떡꽤잘맞는티격태격친해지는"+KEYS.map(function(k){return M[k].name+M[k].blurb}).join("");
  var fl=document.fonts&&document.fonts.load?Promise.all(["700","800","900"].map(function(w){return document.fonts.load(w+" 40px Pretendard",tx)})).catch(function(){}):Promise.resolve();
  fl.then(function(){return Promise.all(KEYS.map(art))}).then(function(a){
   var imgs={};KEYS.forEach(function(k,i){imgs[k]=a[i]});
