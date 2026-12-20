@@ -102,7 +102,7 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
 var IMG_DIR="img/",IMG_EXT=".webp";
 var URL_="https://simroro.github.io/simroro/xmas-7q4k/";
 var M={
- keroro:{name:"케로로",color:"#8CE000",phrase:"왁자지껄한",blurb:"파티 대장이 되어서 건프라 자랑하며 분위기를 띄워 줄 거예요"},
+ keroro:{name:"케로로",color:"#8CE000",phrase:"왁자지껄한",blurb:"파티 대장이 되어서 만화책 돌려 읽자며 분위기를 띄워 줄 거예요"},
  giroro:{name:"기로로",color:"#FF8A7A",phrase:"모닥불 앞 따뜻한",blurb:"겉으론 무뚝뚝해도 모닥불 앞에서 군고구마 몰래 챙겨줄 거예요"},
  tamama:{name:"타마마",color:"#FFD400",phrase:"달콤한",blurb:"케이크 한 조각 더 먹자고 조르다가 제일 큰 조각은 슬쩍 양보해 줄 거예요"},
  kururu:{name:"쿠루루",color:"#FFC21A",phrase:"수상한",blurb:"수상한 선물을 몰래 준비해 놓고 '끄끄끄' 웃으며 반응을 구경할 거예요"},
@@ -112,7 +112,7 @@ var KEYS=Object.keys(M);
 // 선택지: [화면 문구, 점수 받는 소대원, 결과 문구에 쓰는 말]
 var Q=[
  {q:"크리스마스 이브에 나는?",o:[["집에서 이불 덮고 영화","dororo","집콕파"],["친구들이랑 파티","keroro","파티파"],["케이크 먹으러 카페 투어","tamama","카페투어파"],["밤새 게임","kururu","밤샘게임파"]]},
- {q:"받고 싶은 선물은?",o:[["한정판 건프라","keroro","한정판 건프라"],["손으로 짠 목도리","giroro","손으로 짠 목도리"],["최신 게임기","kururu","최신 게임기"],["큰 케이크","tamama","큰 케이크"]]},
+ {q:"받고 싶은 선물은?",o:[["만화책 박스 세트","keroro","만화책 박스 세트"],["손으로 짠 목도리","giroro","손으로 짠 목도리"],["최신 게임기","kururu","최신 게임기"],["큰 케이크","tamama","큰 케이크"]]},
  {q:"산타가 우리 집에 오면?",o:[["침입자다! 경계 태세","giroro","경계 태세를 갖추"],["같이 사진 찍자고 조름","tamama","사진 찍자고 조르"],["조용히 지켜만 봄","dororo","조용히 지켜보"],["몰래 카메라로 찍어 둠","kururu","몰래 찍어 두"]]}
 ];
 var FONT='"Noto Serif KR","Noto Serif CJK KR",serif';
