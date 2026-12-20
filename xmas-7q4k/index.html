@@ -119,11 +119,11 @@ var FONT='"Noto Serif KR","Noto Serif CJK KR",serif';
 var $=function(id){return document.getElementById(id)};
 var picks=[],step=0,file=null,current=null,artCache={};
 function rnd(n){return Math.floor(Math.random()*n)}
-function decide(sel){ // 선택지마다 1점, 동점이면 동점인 소대원 중 랜덤
+function decide(sel){ // 선택지마다 1점, 동점이면 3번째 답으로 정해요 (같은 답이면 항상 같은 결과)
  var sc={};KEYS.forEach(function(k){sc[k]=0});
  sel.forEach(function(o,i){sc[Q[i].o[o][1]]++});
  var max=Math.max.apply(null,KEYS.map(function(k){return sc[k]})),top=KEYS.filter(function(k){return sc[k]===max});
- return top[rnd(top.length)];
+ return top[sel[2]%top.length];
 }
 function build(sel,who){
  var a1=Q[0].o[sel[0]],a2=Q[1].o[sel[1]],a3=Q[2].o[sel[2]],m=M[who];
