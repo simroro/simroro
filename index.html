@@ -425,5 +425,16 @@ function run(){busy=1;node(document.documentElement);var t=tr(document.title);if
 run();new MutationObserver(function(ms){if(busy)return;busy=1;ms.forEach(function(m){if(m.type==='childList')m.addedNodes.forEach(node);else if(m.type==='characterData')node(m.target)});busy=0}).observe(document.documentElement,{childList:true,subtree:true,characterData:true})});
 }else{window.googleTranslateElementInit=function(){new google.translate.TranslateElement({pageLanguage:'ko',includedLanguages:'en,ja,zh-CN',autoDisplay:false},'gt_el')};var s=document.createElement('script');s.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';document.head.appendChild(s)}})();</script>
 <!--/tr-widget-->
+<script>
+/* 버튼별 클릭 수: Clarity 사용자 지정 이벤트 (click_버튼이름) */
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a');
+  if(!a||!window.clarity)return;
+  var tt=a.querySelector('.t');var nw=tt&&tt.querySelector('.new');var t=(a.getAttribute('data-track')||(tt?(nw?tt.textContent.replace(nw.textContent,''):tt.textContent):'')||a.getAttribute('aria-label')||a.textContent||'').replace(/[↗→↓]/g,'').replace(/\s+/g,' ').trim().slice(0,40);
+  var sec=a.closest('details');var g=sec&&sec.querySelector('summary')?sec.querySelector('summary').textContent.replace(/\s+/g,' ').trim().slice(0,20):'';
+  var name='click_'+(g?g+'_':'')+(t||a.hostname);
+  try{clarity('event',name);clarity('set','last_click',name);}catch(_){}
+},true);
+</script>
 </body>
 </html>
