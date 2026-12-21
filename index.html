@@ -217,12 +217,11 @@
       .new { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 99px; background: var(--melon); color: var(--melon-ink); font-size: 11px; font-weight: 800; vertical-align: 2px; }
       .new.sale { background: #e8402f; color: #fff; }
       .more-list { display: flex; flex-direction: column; gap: 10px; }
-      .more-tests summary { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; cursor: pointer; list-style: none; font-size: 14px; font-weight: 700; color: var(--green); -webkit-tap-highlight-color: transparent; }
-      .more-tests summary::-webkit-details-marker { display: none; }
-      .more-tests summary::after { content: "+"; font-size: 18px; }
-      .more-tests[open] summary::after { content: "−"; }
-      .more-tests[open] summary { margin-bottom: 0; }
-      .more-tests summary:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 8px; }
+      .more-tests > summary, .more-posts > summary { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; cursor: pointer; list-style: none; font-size: 14px; font-weight: 700; color: var(--green); -webkit-tap-highlight-color: transparent; }
+      .more-tests > summary::-webkit-details-marker, .more-posts > summary::-webkit-details-marker { display: none; }
+      .more-tests > summary::after, .more-posts > summary::after { content: "+"; font-size: 18px; }
+      .more-tests[open] > summary::after, .more-posts[open] > summary::after { content: "−"; }
+      .more-tests > summary:focus-visible, .more-posts > summary:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 8px; }
       .groups { gap: 10px; padding-top: 28px; }
       .group { padding: 0 16px; }
       .group summary { display: flex; align-items: center; gap: 8px; min-height: 52px; cursor: pointer; list-style: none; -webkit-tap-highlight-color: transparent; }
@@ -278,7 +277,7 @@
           <span class="go" aria-hidden="true">›</span>
         </a>
         <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/invasion/" target="_blank" rel="noopener">
-          <span><span class="t">👽 퍼렁별 침략 작전 성공률 테스트<span class="new">NEW</span></span><span class="d">돌발 상황 12개, 내가 지휘관이면 성공률은?</span></span>
+          <span><span class="t">👽 퍼렁별 침략 작전 성공률 테스트</span><span class="d">돌발 상황 12개, 내가 지휘관이면 성공률은?</span></span>
           <span class="go" aria-hidden="true">›</span>
         </a>
         <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/test2/" target="_blank" rel="noopener">
@@ -340,6 +339,9 @@
         </details>
 
 
+        <details class="more-posts">
+          <summary>지난 게시물 더 보기</summary>
+          <div class="more-list">
         <details class="group">
           <summary><h3>치비누이</h3></summary>
           <a href="https://search.p-bandai.jp/?C1&amp;C2&amp;C3&amp;C4&amp;C5=30,AA&amp;C6&amp;C7&amp;C8&amp;c=60&amp;exact_dictionary_list&amp;op_cate&amp;op_ckana&amp;op_cname&amp;op_sf=0&amp;p&amp;page=1&amp;q=ケロロ軍曹&amp;q2=ケロロ軍曹&amp;search_on_flg=1&amp;select_sc&amp;sort=0" target="_blank" rel="noopener">P-Bandai 케로로 굿즈 <span class="arrow" aria-hidden="true">↗</span></a>
@@ -408,6 +410,8 @@
           <a href="https://munyugurumi.jp/s/P6zabf" target="_blank" rel="noopener">무뉴구루미 <span class="arrow" aria-hidden="true">↗</span></a>
           <a href="https://shop.yujin-llc.co.jp/releases?type=prize&amp;sort=hot&amp;lang=ko" target="_blank" rel="noopener">반프레스토 피규어 <span class="arrow" aria-hidden="true">↗</span></a>
           <a href="https://collabo-cafe.com/en/events/collabo/keroro-chara-pop-store-akihabara-2026/" target="_blank" rel="noopener">팝업스토어 투어 <span class="arrow" aria-hidden="true">↗</span></a>
+        </details>
+          </div>
         </details>
       </section>
 
