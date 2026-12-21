@@ -216,6 +216,13 @@
       .link-btn.channel .go { color: #fff; }
       .new { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 99px; background: var(--melon); color: var(--melon-ink); font-size: 11px; font-weight: 800; vertical-align: 2px; }
       .new.sale { background: #e8402f; color: #fff; }
+      .more-list { display: flex; flex-direction: column; gap: 10px; }
+      .more-tests summary { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; cursor: pointer; list-style: none; font-size: 14px; font-weight: 700; color: var(--green); -webkit-tap-highlight-color: transparent; }
+      .more-tests summary::-webkit-details-marker { display: none; }
+      .more-tests summary::after { content: "+"; font-size: 18px; }
+      .more-tests[open] summary::after { content: "−"; }
+      .more-tests[open] summary { margin-bottom: 0; }
+      .more-tests summary:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 8px; }
       .groups { gap: 10px; padding-top: 28px; }
       .group { padding: 0 16px; }
       .group summary { display: flex; align-items: center; gap: 8px; min-height: 52px; cursor: pointer; list-style: none; -webkit-tap-highlight-color: transparent; }
@@ -270,10 +277,17 @@
           <span><span class="t">🎄 크리스마스를 같이 보낼 소대원은?<span class="new">NEW</span></span><span class="d">질문 3개, 10초면 결과가 나와요</span></span>
           <span class="go" aria-hidden="true">›</span>
         </a>
-        <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/test2/" target="_blank" rel="noopener">
-          <span><span class="t">나와 어울리는 캐릭터는? 리메이크<span class="new">NEW</span></span><span class="d">저번 결과 아쉬웠다면 다시 해 보세요</span></span>
+        <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/invasion/" target="_blank" rel="noopener">
+          <span><span class="t">👽 퍼렁별 침략 작전 성공률 테스트<span class="new">NEW</span></span><span class="d">돌발 상황 12개, 내가 지휘관이면 성공률은?</span></span>
           <span class="go" aria-hidden="true">›</span>
         </a>
+        <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/test2/" target="_blank" rel="noopener">
+          <span><span class="t">나와 어울리는 캐릭터는? 리메이크</span><span class="d">저번 결과 아쉬웠다면 다시 해 보세요</span></span>
+          <span class="go" aria-hidden="true">›</span>
+        </a>
+        <details class="more-tests">
+          <summary>지난 테스트 더 보기</summary>
+          <div class="more-list">
         <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/test/" target="_blank" rel="noopener">
           <span><span class="t">나와 어울리는 캐릭터는?</span><span class="d">질문 12개로 찾는 내 캐릭터</span></span>
           <span class="go" aria-hidden="true">›</span>
@@ -286,6 +300,8 @@
           <span><span class="t">내 케로로 덕질력은?</span><span class="d">꽤 어려운데, 풀 수 있을까?</span></span>
           <span class="go" aria-hidden="true">›</span>
         </a>
+          </div>
+        </details>
         <a class="link-btn hot" href="https://influencers.coupang.com/s/02_463" target="_blank" rel="noopener">
           <span class="t">영상 속 제품 혹은 추천 제품</span>
           <span class="d">쿠팡에서 제품 보기</span>
