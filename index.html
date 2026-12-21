@@ -439,7 +439,7 @@ var cur=ck('lang')||'ko',w=document.getElementById('trw'),h=location.hostname,gm
 document.getElementById('trb').onclick=function(){w.classList.toggle('o')};
 function clr(n){['','.'+h].forEach(function(d){document.cookie=n+'=;path=/;expires=Thu, 01 Jan 1970 00:00:00 GMT'+(d?';domain='+d:'')})}
 w.querySelectorAll('.m button').forEach(function(b){b.onclick=function(){var l=b.dataset.l;clr('googtrans');clr('lang');
-if(l!=='ko'){document.cookie='lang='+l+';path=/;max-age=31536000';if(!DICT)document.cookie='googtrans=/ko/'+gmap[l]+';path=/'}location.reload()}});
+if(l!=='ko'){document.cookie='lang='+l+';path=/;max-age=31536000';document.cookie='googtrans=/ko/'+gmap[l]+';path=/'}location.reload()}});
 if(cur==='ko')return;
 if(DICT){document.documentElement.lang=cur==='zh'?'zh-CN':cur;
 fetch(DICT).then(function(r){return r.json()}).then(function(all){var d=all[cur]||{};if(!Object.keys(d).length)return;var busy=0;
