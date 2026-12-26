@@ -9,7 +9,7 @@ form.addEventListener('submit',async e=>{
  e.preventDefault();if(button.disabled)return;feedback.hidden=true;const data=new FormData(form);
  let handle=String(data.get('handle')||'').trim().replace(/^@/,'').toLowerCase();
  if(!/^[a-z0-9._]{1,30}$/.test(handle)||handle.endsWith('.')||handle.includes('..')){message('인스타그램 아이디만 입력해 주세요. 영문·숫자·밑줄·마침표를 사용할 수 있어요.');$('handle').focus();return}
- const payload={kind,handle,prize:data.get('prize'),code:data.get('code'),consent:data.get('consent')==='on',member:data.get('member')==='on',honeypot:data.get('website')||''};
+ const payload={kind,handle,prize:data.get('prize'),code:data.get('code'),wish:data.get('wish'),consent:data.get('consent')==='on',member:data.get('member')==='on',honeypot:data.get('website')||''};
  button.disabled=true;button.textContent='접수 중…';
  try{
   const r=await fetch(API+'/api/enter',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(payload)});
