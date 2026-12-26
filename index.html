@@ -231,6 +231,32 @@
       .group summary h3 { padding: 8px 0; }
       .group summary:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 6px; }
       .group[open] { padding-bottom: 6px; }
+
+      /* 2026-12-26: 최신 구매/다운로드 링크를 첫 화면에 */
+      .hero { padding: 18px 24px 29px; }
+      .hero::after { height: 29px; }
+      .avatar { width: 94px; height: 94px; border-width: 4px; }
+      .profile { margin-top: -7px; padding: 0 18px; }
+      .credit-top { margin: -20px 0 5px; font-size: 10px; }
+      .handle-top { font-size: 15px; }
+      .bio { margin-top: 4px; font-size: 14px; }
+      .actions-row { margin-top: 8px; }
+      .profile a.profile-email, .socials a { min-height: 40px; height: 40px; }
+      .socials a { width: 40px; }
+      .official-note { margin-top: 9px; font-size: 11.5px; line-height: 1.45; }
+      .quick-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 12px auto 0; }
+      .quick-nav .jump { margin: 0; min-height: 40px; padding: 8px 13px; border-radius: 999px; background: #fff; text-decoration: none; border: 1px solid #c9dfb0; font-size: 13px; }
+      .quick-nav .primary { background: var(--green); color: #fff; border-color: var(--green); }
+      .groups { padding-top: 18px; gap: 9px; }
+      .groups-head { padding-bottom: 2px; }
+      .group.featured { border: 1px solid #a9cc89; box-shadow: 0 3px 14px rgba(47,122,42,.09); }
+      .group.featured summary h3 { color: var(--melon-ink); }
+      .group.featured a { color: var(--green); font-weight: 700; }
+      .links { padding-top: 21px; }
+      .links .channel { margin: 0 0 4px; }
+      .recommendations { padding-top: 12px; }
+      .recommendations .hot { margin-top: 0; }
+      @media (min-width: 600px) { .phone .hero { padding: 18px 24px 29px; } }
     </style>
   </head>
   <body>
@@ -263,49 +289,10 @@
         </nav>
         </div>
         <p class="official-note">공식 계정은 인스타 @463simroro, 스레드 @simroro463뿐이에요.<br>이 외 계정은 모두 사칭이에요.</p>
-        <a class="jump" href="#posts">댓글에서 본 링크 찾기 ↓</a>
-      </section>
-
-      <section class="links" aria-label="링크">
-        <a class="link-btn row hot channel" href="https://www.instagram.com/channel/0g2YAA1QIHjOyGBR/" target="_blank" rel="noopener">
-          <span><span class="t">📢 심로로 채널 참여하기</span><span class="d">새 소식을 가장 먼저 받아보세요</span></span>
-          <span class="go" aria-hidden="true">›</span>
-        </a>
-        <h2 class="section-title">케로로 테스트</h2>
-        <a class="link-btn row" href="https://simroro.github.io/simroro/xmas-7q4k/" target="_blank" rel="noopener">
-          <span><span class="t">🎄 크리스마스를 같이 보낼 소대원은?<span class="new">NEW</span></span><span class="d">질문 3개, 10초면 결과가 나와요</span></span>
-          <span class="go" aria-hidden="true">›</span>
-        </a>
-        <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/invasion/" target="_blank" rel="noopener">
-          <span><span class="t">👽 퍼렁별 침략 작전 성공률 테스트</span><span class="d">돌발 상황 12개, 내가 지휘관이면 성공률은?</span></span>
-          <span class="go" aria-hidden="true">›</span>
-        </a>
-        <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/test2/" target="_blank" rel="noopener">
-          <span><span class="t">나와 어울리는 캐릭터는? 리메이크</span><span class="d">저번 결과 아쉬웠다면 다시 해 보세요</span></span>
-          <span class="go" aria-hidden="true">›</span>
-        </a>
-        <details class="more-tests">
-          <summary>지난 테스트 더 보기</summary>
-          <div class="more-list">
-        <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/test/" target="_blank" rel="noopener">
-          <span><span class="t">나와 어울리는 캐릭터는?</span><span class="d">질문 12개로 찾는 내 캐릭터</span></span>
-          <span class="go" aria-hidden="true">›</span>
-        </a>
-        <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/" target="_blank" rel="noopener">
-          <span><span class="t">케로로 운명 테스트</span><span class="d">클릭 한 번으로 내 운명의 캐릭터 찾기</span></span>
-          <span class="go" aria-hidden="true">›</span>
-        </a>
-        <a class="link-btn row" href="https://simroro.github.io/Keroro-quiz" target="_blank" rel="noopener">
-          <span><span class="t">내 케로로 덕질력은?</span><span class="d">꽤 어려운데, 풀 수 있을까?</span></span>
-          <span class="go" aria-hidden="true">›</span>
-        </a>
-          </div>
-        </details>
-        <a class="link-btn hot" href="https://influencers.coupang.com/s/02_463" target="_blank" rel="noopener">
-          <span class="t">영상 속 제품 혹은 추천 제품</span>
-          <span class="d">쿠팡에서 제품 보기</span>
-        </a>
-        <p class="notice">이 링크로 구매하면 심로로가 일정액의 수수료를 받아요</p>
+        <nav class="quick-nav" aria-label="빠른 이동">
+          <a class="jump primary" href="#posts">굿즈·프사 링크 ↓</a>
+          <a class="jump" href="#tests">케로로 테스트 ↓</a>
+        </nav>
       </section>
 
       <section class="groups" id="posts" aria-label="게시물 링크 모음">
@@ -314,7 +301,12 @@
           <p>댓글로 받았던 링크, 여기서도 바로 열 수 있어요</p>
         </div>
 
-        <details class="group" open>
+        <details class="group featured" open>
+          <summary><h3>케로로 소대 프사 공유 <span class="sub">프사 침략 작전 1탄</span></h3></summary>
+          <a href="./pfp/">무료 PNG 다운로드 <span class="arrow" aria-hidden="true">↗</span></a>
+        </details>
+
+        <details class="group featured" open>
           <summary><h3>케로로 마스코트 &amp; 구미 2탄 <span class="sub">한국 구매대행 예약 12/26</span></h3></summary>
           <a href="https://sazo.kr/detail/upp/1c0e0d70a8eea8f32a4cd87606cc9c41628a3e70" target="_blank" rel="noopener">사줘 12개입 BOX 예약 <span class="arrow" aria-hidden="true">↗</span></a>
           <a href="https://www.bandai.co.jp/candy/products/2027/4570117933950000.html" target="_blank" rel="noopener">반다이 공식 상품 정보 <span class="arrow" aria-hidden="true">↗</span></a>
@@ -419,6 +411,51 @@
         </details>
           </div>
         </details>
+      </section>
+
+      <section class="links" id="tests" aria-label="케로로 테스트">
+        <a class="link-btn row hot channel" href="https://www.instagram.com/channel/0g2YAA1QIHjOyGBR/" target="_blank" rel="noopener">
+          <span><span class="t">📢 심로로 채널 참여하기</span><span class="d">새 소식을 가장 먼저 받아보세요</span></span>
+          <span class="go" aria-hidden="true">›</span>
+        </a>
+        <h2 class="section-title">케로로 테스트</h2>
+        <a class="link-btn row" href="https://simroro.github.io/simroro/xmas-7q4k/" target="_blank" rel="noopener">
+          <span><span class="t">🎄 크리스마스를 같이 보낼 소대원은?</span><span class="d">질문 3개, 10초면 결과가 나와요</span></span>
+          <span class="go" aria-hidden="true">›</span>
+        </a>
+        <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/invasion/" target="_blank" rel="noopener">
+          <span><span class="t">👽 퍼렁별 침략 작전 성공률 테스트</span><span class="d">돌발 상황 12개, 내가 지휘관이면 성공률은?</span></span>
+          <span class="go" aria-hidden="true">›</span>
+        </a>
+        <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/test2/" target="_blank" rel="noopener">
+          <span><span class="t">나와 어울리는 캐릭터는? 리메이크</span><span class="d">저번 결과 아쉬웠다면 다시 해 보세요</span></span>
+          <span class="go" aria-hidden="true">›</span>
+        </a>
+        <details class="more-tests">
+          <summary>지난 테스트 더 보기</summary>
+          <div class="more-list">
+        <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/test/" target="_blank" rel="noopener">
+          <span><span class="t">나와 어울리는 캐릭터는?</span><span class="d">질문 12개로 찾는 내 캐릭터</span></span>
+          <span class="go" aria-hidden="true">›</span>
+        </a>
+        <a class="link-btn row" href="https://simroro.github.io/keroro_rancha/" target="_blank" rel="noopener">
+          <span><span class="t">케로로 운명 테스트</span><span class="d">클릭 한 번으로 내 운명의 캐릭터 찾기</span></span>
+          <span class="go" aria-hidden="true">›</span>
+        </a>
+        <a class="link-btn row" href="https://simroro.github.io/Keroro-quiz" target="_blank" rel="noopener">
+          <span><span class="t">내 케로로 덕질력은?</span><span class="d">꽤 어려운데, 풀 수 있을까?</span></span>
+          <span class="go" aria-hidden="true">›</span>
+        </a>
+          </div>
+        </details>
+      </section>
+
+      <section class="links recommendations" aria-label="추천 상품">
+        <a class="link-btn hot" href="https://influencers.coupang.com/s/02_463" target="_blank" rel="noopener">
+          <span class="t">영상 속 제품 혹은 추천 제품</span>
+          <span class="d">쿠팡에서 제품 보기</span>
+        </a>
+        <p class="notice">이 링크로 구매하면 심로로가 일정액의 수수료를 받아요</p>
       </section>
 
       <footer class="contact">
